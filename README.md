@@ -1,4 +1,4 @@
-# Holocrón Galáctico 🌌
+# Holocrón Galáctico 
 
 **Holocrón Galáctico** es una aplicación nativa de Android desarrollada en **Kotlin** con **Jetpack Compose** que consume la API REST pública de Star Wars ([SWAPI](https://swapi.dev/api/)) para explorar personajes, expedientes detallados y el catálogo cinematográfico de la saga.
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 🏛️ Arquitectura y Estructura de Paquetes
+## Arquitectura y Estructura de Paquetes
 
 ```text
 com.santiagoosorio.holocron/
@@ -70,7 +70,7 @@ com.santiagoosorio.holocron/
 
 ---
 
-## 📸 Capturas de Pantalla
+## Capturas de Pantalla
 
 Las capturas de pantalla de la aplicación se encuentran en la carpeta `screenshots/`:
 
@@ -80,7 +80,7 @@ Las capturas de pantalla de la aplicación se encuentran en la carpeta `screensh
 
 ---
 
-## 🔌 Contrato de la API
+## Contrato de la API
 
 URL Base: `https://swapi.dev/api/`
 
