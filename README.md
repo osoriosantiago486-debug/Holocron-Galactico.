@@ -4,7 +4,7 @@
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 - **Lenguaje:** Kotlin 2.2.10
 - **UI:** Jetpack Compose (BOM 2026.02.01) + Material Design 3
@@ -47,7 +47,7 @@ com.santiagoosorio.holocron/
 
 ---
 
-## 📱 Funcionamiento de las Cuatro Pantallas
+## Funcionamiento de las Cuatro Pantallas
 
 1. **HomeScreen (`home`):**
    - Pantalla principal de bienvenida al Holocrón Galáctico.
